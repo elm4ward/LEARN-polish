@@ -1,0 +1,33 @@
+{
+  "topicId": "basics",
+  "topicName": { "de": "Grundlagen", "pl": "Podstawy" },
+  "icon": "star",
+  "level": 1,
+  "words": [
+    { "id": "pl_czesc", "pl": "cześć", "de": "Hallo / Tschüss", "phonetic": "tscheschtsch", "gender": null, "tags": ["greeting", "a1"] },
+    { "id": "pl_dzien_dobry", "pl": "dzień dobry", "de": "Guten Tag", "phonetic": "dschjen dobry", "gender": null, "tags": ["greeting", "a1"] },
+    { "id": "pl_dobranoc", "pl": "dobranoc", "de": "Gute Nacht", "phonetic": "dobranoz", "gender": null, "tags": ["greeting", "a1"] },
+    { "id": "pl_tak", "pl": "tak", "de": "ja", "phonetic": "tak", "gender": null, "tags": ["basic", "a1"] },
+    { "id": "pl_nie", "pl": "nie", "de": "nein", "phonetic": "nje", "gender": null, "tags": ["basic", "a1"] },
+    { "id": "pl_dziekuje", "pl": "dziękuję", "de": "danke", "phonetic": "dschjenkuje", "gender": null, "tags": ["polite", "a1"] },
+    { "id": "pl_prosze", "pl": "proszę", "de": "bitte", "phonetic": "prosche", "gender": null, "tags": ["polite", "a1"] },
+    { "id": "pl_przepraszam", "pl": "przepraszam", "de": "Entschuldigung", "phonetic": "pschepra-scham", "gender": null, "tags": ["polite", "a1"] },
+    { "id": "pl_jeden", "pl": "jeden", "de": "eins", "phonetic": "jeden", "gender": "m", "tags": ["number", "a1"] },
+    { "id": "pl_dwa", "pl": "dwa", "de": "zwei", "phonetic": "dwa", "gender": "m", "tags": ["number", "a1"] },
+    { "id": "pl_trzy", "pl": "trzy", "de": "drei", "phonetic": "tschy", "gender": null, "tags": ["number", "a1"] },
+    { "id": "pl_cztery", "pl": "cztery", "de": "vier", "phonetic": "tschtery", "gender": null, "tags": ["number", "a1"] },
+    { "id": "pl_piec", "pl": "pięć", "de": "fünf", "phonetic": "pjentsch", "gender": null, "tags": ["number", "a1"] },
+    { "id": "pl_czerwony", "pl": "czerwony", "de": "rot", "phonetic": "tscherwony", "gender": "m", "tags": ["color", "a1"] },
+    { "id": "pl_niebieski", "pl": "niebieski", "de": "blau", "phonetic": "njebjeski", "gender": "m", "tags": ["color", "a1"] },
+    { "id": "pl_zielony", "pl": "zielony", "de": "grün", "phonetic": "schelony", "gender": "m", "tags": ["color", "a1"] },
+    { "id": "pl_bialy", "pl": "biały", "de": "weiß", "phonetic": "bjawi", "gender": "m", "tags": ["color", "a1"] },
+    { "id": "pl_czarny", "pl": "czarny", "de": "schwarz", "phonetic": "tscharny", "gender": "m", "tags": ["color", "a1"] },
+    { "id": "pl_dom", "pl": "dom", "de": "das Haus", "phonetic": "dom", "gender": "m", "tags": ["noun", "a1"] },
+    { "id": "pl_woda", "pl": "woda", "de": "das Wasser", "phonetic": "woda", "gender": "f", "tags": ["noun", "a1"] },
+    { "id": "pl_chleb", "pl": "chleb", "de": "das Brot", "phonetic": "chlep", "gender": "m", "tags": ["noun", "a1"] },
+    { "id": "pl_duzy", "pl": "duży", "de": "groß", "phonetic": "duschy", "gender": "m", "tags": ["adjective", "a1"] },
+    { "id": "pl_maly", "pl": "mały", "de": "klein", "phonetic": "mawi", "gender": "m", "tags": ["adjective", "a1"] },
+    { "id": "pl_dobry", "pl": "dobry", "de": "gut", "phonetic": "dobry", "gender": "m", "tags": ["adjective", "a1"] },
+    { "id": "pl_zly", "pl": "zły", "de": "schlecht / böse", "phonetic": "swi", "gender": "m", "tags": ["adjective", "a1"] }
+  ]
+}

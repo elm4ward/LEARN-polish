@@ -1,0 +1,140 @@
+{
+  "levelId": "a1",
+  "sentences": [
+    {
+      "id": "s_a1_001",
+      "pl": "To jest mój pies.",
+      "de": "Das ist mein Hund.",
+      "words": ["to", "jest", "mój", "pies"],
+      "blanks": ["pies"],
+      "vocabRefs": ["pl_pies"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_002",
+      "pl": "Lubię jabłka.",
+      "de": "Ich mag Äpfel.",
+      "words": ["lubię", "jabłka"],
+      "blanks": ["jabłka"],
+      "vocabRefs": ["pl_jablko"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_003",
+      "pl": "Mama jest w domu.",
+      "de": "Mama ist zu Hause.",
+      "words": ["mama", "jest", "w", "domu"],
+      "blanks": ["mama"],
+      "vocabRefs": ["pl_mama"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_004",
+      "pl": "Kot pije mleko.",
+      "de": "Die Katze trinkt Milch.",
+      "words": ["kot", "pije", "mleko"],
+      "blanks": ["mleko"],
+      "vocabRefs": ["pl_kot", "pl_mleko"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_005",
+      "pl": "Mój brat jest w szkole.",
+      "de": "Mein Bruder ist in der Schule.",
+      "words": ["mój", "brat", "jest", "w", "szkole"],
+      "blanks": ["brat"],
+      "vocabRefs": ["pl_brat", "pl_szkola"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_006",
+      "pl": "Piję herbatę.",
+      "de": "Ich trinke Tee.",
+      "words": ["piję", "herbatę"],
+      "blanks": ["herbatę"],
+      "vocabRefs": ["pl_herbata"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_007",
+      "pl": "Ptak jest na drzewie.",
+      "de": "Der Vogel ist auf dem Baum.",
+      "words": ["ptak", "jest", "na", "drzewie"],
+      "blanks": ["ptak"],
+      "vocabRefs": ["pl_ptak"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_008",
+      "pl": "Babcia robi ciasto.",
+      "de": "Die Oma backt einen Kuchen.",
+      "words": ["babcia", "robi", "ciasto"],
+      "blanks": ["ciasto"],
+      "vocabRefs": ["pl_babcia", "pl_ciasto"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_009",
+      "pl": "Chcę chleb z masłem.",
+      "de": "Ich möchte Brot mit Butter.",
+      "words": ["chcę", "chleb", "z", "masłem"],
+      "blanks": ["chleb"],
+      "vocabRefs": ["pl_chleb", "pl_maslo"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_010",
+      "pl": "Siostra czyta książkę.",
+      "de": "Die Schwester liest ein Buch.",
+      "words": ["siostra", "czyta", "książkę"],
+      "blanks": ["książkę"],
+      "vocabRefs": ["pl_siostra", "pl_ksiazka"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_011",
+      "pl": "Dzieci jedzą jabłka.",
+      "de": "Die Kinder essen Äpfel.",
+      "words": ["dzieci", "jedzą", "jabłka"],
+      "blanks": ["jabłka"],
+      "vocabRefs": ["pl_dziecko", "pl_jablko"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_012",
+      "pl": "Nauczyciel jest w klasie.",
+      "de": "Der Lehrer ist im Klassenzimmer.",
+      "words": ["nauczyciel", "jest", "w", "klasie"],
+      "blanks": ["nauczyciel"],
+      "vocabRefs": ["pl_nauczyciel", "pl_klasa"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_013",
+      "pl": "Koń jest duży.",
+      "de": "Das Pferd ist groß.",
+      "words": ["koń", "jest", "duży"],
+      "blanks": ["koń"],
+      "vocabRefs": ["pl_kon"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_014",
+      "pl": "Kawa jest gorąca.",
+      "de": "Der Kaffee ist heiß.",
+      "words": ["kawa", "jest", "gorąca"],
+      "blanks": ["kawa"],
+      "vocabRefs": ["pl_kawa"],
+      "tags": ["a1"]
+    },
+    {
+      "id": "s_a1_015",
+      "pl": "Tata ma samochód.",
+      "de": "Papa hat ein Auto.",
+      "words": ["tata", "ma", "samochód"],
+      "blanks": ["tata"],
+      "vocabRefs": ["pl_tata"],
+      "tags": ["a1"]
+    }
+  ]
+}

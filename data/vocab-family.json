@@ -1,0 +1,23 @@
+{
+  "topicId": "family",
+  "topicName": { "de": "Familie", "pl": "Rodzina" },
+  "icon": "family",
+  "level": 3,
+  "words": [
+    { "id": "pl_mama", "pl": "mama", "de": "die Mama", "phonetic": "mama", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_tata", "pl": "tata", "de": "der Papa", "phonetic": "tata", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_brat", "pl": "brat", "de": "der Bruder", "phonetic": "brat", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_siostra", "pl": "siostra", "de": "die Schwester", "phonetic": "schostra", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_babcia", "pl": "babcia", "de": "die Großmutter / die Oma", "phonetic": "baptscha", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_dziadek", "pl": "dziadek", "de": "der Großvater / der Opa", "phonetic": "dschadek", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_syn", "pl": "syn", "de": "der Sohn", "phonetic": "syn", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_corka", "pl": "córka", "de": "die Tochter", "phonetic": "tsurka", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_maz", "pl": "mąż", "de": "der Ehemann", "phonetic": "monsch", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_zona", "pl": "żona", "de": "die Ehefrau", "phonetic": "schona", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_dziecko", "pl": "dziecko", "de": "das Kind", "phonetic": "dschetsko", "gender": "n", "tags": ["family", "a1"] },
+    { "id": "pl_rodzice", "pl": "rodzice", "de": "die Eltern", "phonetic": "rodschize", "gender": null, "tags": ["family", "a1"] },
+    { "id": "pl_wujek", "pl": "wujek", "de": "der Onkel", "phonetic": "wujek", "gender": "m", "tags": ["family", "a1"] },
+    { "id": "pl_ciocia", "pl": "ciocia", "de": "die Tante", "phonetic": "tschotscha", "gender": "f", "tags": ["family", "a1"] },
+    { "id": "pl_kuzyn", "pl": "kuzyn", "de": "der Cousin", "phonetic": "kusin", "gender": "m", "tags": ["family", "a1"] }
+  ]
+}

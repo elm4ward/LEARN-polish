@@ -1,0 +1,25 @@
+{
+  "topicId": "food",
+  "topicName": { "de": "Essen & Trinken", "pl": "Jedzenie i picie" },
+  "icon": "food",
+  "level": 2,
+  "words": [
+    { "id": "pl_chleb", "pl": "chleb", "de": "das Brot", "phonetic": "chlep", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_mleko", "pl": "mleko", "de": "die Milch", "phonetic": "mleko", "gender": "n", "tags": ["food", "a1"] },
+    { "id": "pl_woda", "pl": "woda", "de": "das Wasser", "phonetic": "woda", "gender": "f", "tags": ["food", "a1"] },
+    { "id": "pl_jablko", "pl": "jabłko", "de": "der Apfel", "phonetic": "japko", "gender": "n", "tags": ["food", "a1"] },
+    { "id": "pl_ser", "pl": "ser", "de": "der Käse", "phonetic": "ser", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_maslo", "pl": "masło", "de": "die Butter", "phonetic": "maswo", "gender": "n", "tags": ["food", "a1"] },
+    { "id": "pl_mieso", "pl": "mięso", "de": "das Fleisch", "phonetic": "mjensso", "gender": "n", "tags": ["food", "a1"] },
+    { "id": "pl_ryz", "pl": "ryż", "de": "der Reis", "phonetic": "rysch", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_ziemniak", "pl": "ziemniak", "de": "die Kartoffel", "phonetic": "schemnjak", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_pomidor", "pl": "pomidor", "de": "die Tomate", "phonetic": "pomidor", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_ogorek", "pl": "ogórek", "de": "die Gurke", "phonetic": "ogurek", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_herbata", "pl": "herbata", "de": "der Tee", "phonetic": "herbata", "gender": "f", "tags": ["food", "a1"] },
+    { "id": "pl_kawa", "pl": "kawa", "de": "der Kaffee", "phonetic": "kawa", "gender": "f", "tags": ["food", "a1"] },
+    { "id": "pl_cukier", "pl": "cukier", "de": "der Zucker", "phonetic": "tsukjer", "gender": "m", "tags": ["food", "a1"] },
+    { "id": "pl_sol", "pl": "sól", "de": "das Salz", "phonetic": "sul", "gender": "f", "tags": ["food", "a1"] },
+    { "id": "pl_ciasto", "pl": "ciasto", "de": "der Kuchen", "phonetic": "tschasto", "gender": "n", "tags": ["food", "a1"] },
+    { "id": "pl_jajko", "pl": "jajko", "de": "das Ei", "phonetic": "jaiko", "gender": "n", "tags": ["food", "a1"] }
+  ]
+}

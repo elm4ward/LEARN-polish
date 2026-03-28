@@ -1,0 +1,23 @@
+{
+  "topicId": "school",
+  "topicName": { "de": "Schule", "pl": "Szkoła" },
+  "icon": "school",
+  "level": 4,
+  "words": [
+    { "id": "pl_szkola", "pl": "szkoła", "de": "die Schule", "phonetic": "schkowa", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_nauczyciel", "pl": "nauczyciel", "de": "der Lehrer", "phonetic": "nautschytschel", "gender": "m", "tags": ["school", "a1"] },
+    { "id": "pl_uczen", "pl": "uczeń", "de": "der Schüler", "phonetic": "utschenj", "gender": "m", "tags": ["school", "a1"] },
+    { "id": "pl_ksiazka", "pl": "książka", "de": "das Buch", "phonetic": "kschonschka", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_zeszyt", "pl": "zeszyt", "de": "das Heft", "phonetic": "seschyt", "gender": "m", "tags": ["school", "a1"] },
+    { "id": "pl_olowek", "pl": "ołówek", "de": "der Bleistift", "phonetic": "owuwek", "gender": "m", "tags": ["school", "a1"] },
+    { "id": "pl_dlugopis", "pl": "długopis", "de": "der Kugelschreiber", "phonetic": "dwugopis", "gender": "m", "tags": ["school", "a1"] },
+    { "id": "pl_tablica", "pl": "tablica", "de": "die Tafel", "phonetic": "tabliza", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_lekcja", "pl": "lekcja", "de": "die Unterrichtsstunde", "phonetic": "lektsja", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_przerwa", "pl": "przerwa", "de": "die Pause", "phonetic": "pscherwa", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_klasa", "pl": "klasa", "de": "die Klasse", "phonetic": "klasa", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_matematyka", "pl": "matematyka", "de": "die Mathematik", "phonetic": "matematyka", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_zadanie", "pl": "zadanie", "de": "die Aufgabe", "phonetic": "sadanje", "gender": "n", "tags": ["school", "a1"] },
+    { "id": "pl_ocena", "pl": "ocena", "de": "die Note", "phonetic": "otsena", "gender": "f", "tags": ["school", "a1"] },
+    { "id": "pl_plecak", "pl": "plecak", "de": "der Rucksack", "phonetic": "pletsak", "gender": "m", "tags": ["school", "a1"] }
+  ]
+}

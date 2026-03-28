@@ -1,0 +1,13 @@
+{
+  "vocabTopics": [
+    { "file": "vocab-basics.json", "unlockLevel": 1 },
+    { "file": "vocab-animals.json", "unlockLevel": 1 },
+    { "file": "vocab-food.json", "unlockLevel": 2 },
+    { "file": "vocab-family.json", "unlockLevel": 3 },
+    { "file": "vocab-school.json", "unlockLevel": 4 }
+  ],
+  "sentenceSets": [
+    { "file": "sentences-a1.json", "unlockLevel": 2 },
+    { "file": "sentences-a2.json", "unlockLevel": 5 }
+  ]
+}

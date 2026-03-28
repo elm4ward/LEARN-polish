@@ -1,0 +1,25 @@
+{
+  "topicId": "animals",
+  "topicName": { "de": "Tiere", "pl": "Zwierzęta" },
+  "icon": "paw",
+  "level": 1,
+  "words": [
+    { "id": "pl_pies", "pl": "pies", "de": "der Hund", "phonetic": "pjes", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_kot", "pl": "kot", "de": "die Katze", "phonetic": "kot", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_ptak", "pl": "ptak", "de": "der Vogel", "phonetic": "ptak", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_ryba", "pl": "ryba", "de": "der Fisch", "phonetic": "ryba", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_kon", "pl": "koń", "de": "das Pferd", "phonetic": "konj", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_krowa", "pl": "krowa", "de": "die Kuh", "phonetic": "krowa", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_swinia", "pl": "świnia", "de": "das Schwein", "phonetic": "schwinja", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_mysz", "pl": "mysz", "de": "die Maus", "phonetic": "mysch", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_niedzwiedz", "pl": "niedźwiedź", "de": "der Bär", "phonetic": "njedschiwjedsch", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_wilk", "pl": "wilk", "de": "der Wolf", "phonetic": "wilk", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_lis", "pl": "lis", "de": "der Fuchs", "phonetic": "lis", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_zajac", "pl": "zając", "de": "der Hase", "phonetic": "sajonts", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_motyl", "pl": "motyl", "de": "der Schmetterling", "phonetic": "motyl", "gender": "m", "tags": ["animal", "a1"] },
+    { "id": "pl_zaba", "pl": "żaba", "de": "der Frosch", "phonetic": "schaba", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_kura", "pl": "kura", "de": "das Huhn", "phonetic": "kura", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_owca", "pl": "owca", "de": "das Schaf", "phonetic": "owtsa", "gender": "f", "tags": ["animal", "a1"] },
+    { "id": "pl_kaczka", "pl": "kaczka", "de": "die Ente", "phonetic": "katschka", "gender": "f", "tags": ["animal", "a1"] }
+  ]
+}
